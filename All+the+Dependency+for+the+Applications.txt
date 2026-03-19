@@ -1,0 +1,56 @@
+
+Use These Dependency for the Application. When there 
+
+
+1) Trivia Quiz Application Dependency{
+	
+	implementation "androidx.preference:preference:1.1.0"
+
+}
+
+
+6) Your Hash Tag Application Dependency{
+
+	implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+  
+  	implementation 'com.google.android.material:material:1.0.0'
+    
+	implementation 'androidx.gridlayout:gridlayout:1.0.0'
+    
+	implementation 'androidx.cardview:cardview:1.0.0'
+   
+	implementation 'androidx.recyclerview:recyclerview:1.0.0'
+   
+ 	implementation 'com.makeramen:roundedimageview:2.3.0'
+
+    
+	implementation 'com.google.android.gms:play-services-ads:18.3.0'
+  
+ 	implementation 'com.google.android.ads.consent:consent-library:1.0.7'
+}
+
+7) Music Player Application Dependency{
+
+	// android support library
+    
+		implementation 'com.android.support:support-v4:29.0.2'
+
+    
+       // design support library
+    
+		implementation 'com.android.support:design:29.0.2'
+
+   
+      // cardview
+    
+		implementation 'com.android.support:cardview-v7:29.0.2'
+
+}
+
+10) Online Logo Application Dependency {
+
+	implementation 'com.squareup.picasso:picasso:2.71828'
+
+}
+
+
